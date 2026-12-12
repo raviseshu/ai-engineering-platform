@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>AI Engineering Platform — Architecture & Roadmap</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <h1>AI Engineering Platform</h1>
+  <p>16 disciplines · interactive architecture, interlinks, and roadmap</p>
+</header>
+<main>
+  <section id="controls">
+    <input id="search" type="search" placeholder="Filter disciplines..." />
+    <select id="phaseFilter">
+      <option value="all">All phases</option>
+      <option value="1">Phase 1</option>
+      <option value="2">Phase 2</option>
+      <option value="3">Phase 3</option>
+      <option value="4">Phase 4</option>
+      <option value="5">Phase 5</option>
+    </select>
+  </section>
+  <section id="graph"></section>
+  <section id="details"></section>
+  <section id="roadmap"></section>
+</main>
+<script src="data/disciplines.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

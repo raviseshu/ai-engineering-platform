@@ -1,0 +1,35 @@
+{
+  "name": "ai-engineering-platform",
+  "version": "1.0.0",
+  "description": "A project covering all 16 AI engineering disciplines from the engineering types sheet.",
+  "main": "dist/demo/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/demo/index.js",
+    "demo": "ts-node src/demo/index.ts",
+    "demo:projects": "ts-node src/demo/projects.ts",
+    "lint": "eslint 'src/**/*.ts' --ext .ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "ai-engineering",
+    "prompt-engineering",
+    "rag",
+    "multi-agent",
+    "llmops",
+    "structured-output",
+    "guardrails",
+    "knowledge-graph",
+    "memory",
+    "orchestration"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "zod": "^3.23.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.6.0",
+    "ts-node": "^10.9.2"
+  }
+}
